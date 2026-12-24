@@ -1,0 +1,152 @@
+# security-fleet
+
+Index of **xuange-hu**'s security tool fleet — 140 public repositories, zero-dependency, evidence-first auditors.
+
+- Live, searchable page: https://xuange-hu.github.io/security-fleet/
+- Machine-readable data: [`data.json`](data.json)
+- Main profile: https://github.com/xuange-hu
+
+> Every entry is generated from GitHub metadata (description / topics / stars). Search and filter in the web page.
+
+## All tools (140)
+
+- [**agent-scan**](https://github.com/xuange-hu/agent-scan) — Zero-dependency MCP/Agent security scanner — 30+ rules for prompt injection, tool abuse & secret leakage. Drop-in CI gate
+- [**algoswap**](https://github.com/xuange-hu/algoswap) — crypto-agility and algorithm hardcoding auditor — zero-dep, evidence-first, text/json
+- [**approvalgap**](https://github.com/xuange-hu/approvalgap) — agent high-risk action approval gap detector — zero-dep, evidence-first, text/json
+- [**aspathlens**](https://github.com/xuange-hu/aspathlens) — BGP route policy anomaly detector — zero-dep, evidence-first, text/json
+- [**attest-chain**](https://github.com/xuange-hu/attest-chain) — Offline SLSA/in-toto provenance consistency verifier with named checks — zero-dep, evidence-first, text/json
+- [**authchain**](https://github.com/xuange-hu/authchain) — delegated authorization-chain integrity detector — zero-dep, evidence-first, text/json
+- [**badgebond**](https://github.com/xuange-hu/badgebond) — README badge count vs collected test count bond — zero-dep, evidence-first, text/json
+- [**bilibili-video-crawler**](https://github.com/xuange-hu/bilibili-video-crawler) — Bilibili crawler with WBI signing, rate-limit-aware retry, and SQLite persistence. Download videos & metadata
+- [**blast-radius**](https://github.com/xuange-hu/blast-radius) — Worst-case reachable resource graph from a leaked credential, with shortest grant paths — zero-dep, evidence-first, text/json
+- [**bpfwarden**](https://github.com/xuange-hu/bpfwarden) — Static security audit of eBPF C programs: helpers, maps, privileges — zero-dep, evidence-first, text/json
+- [**breakout**](https://github.com/xuange-hu/breakout) — agent sandbox escape trace detector — zero-dep, evidence-first, text/json
+- [**buildsecret**](https://github.com/xuange-hu/buildsecret) — CI build-time secret injection timing auditor — zero-dep, evidence-first, text/json
+- [**canary-config-diff**](https://github.com/xuange-hu/canary-config-diff) — Semantic config diff ignoring comments, order and formatting noise — zero-dep, evidence-first, text/json
+- [**cbomdiff**](https://github.com/xuange-hu/cbomdiff) — cryptographic bill-of-materials regression detector — zero-dep, evidence-first, text/json
+- [**certclock**](https://github.com/xuange-hu/certclock) — PQC certificate migration deadline auditor — zero-dep, evidence-first, text/json
+- [**cfgseed**](https://github.com/xuange-hu/cfgseed) — AI Hulud worm plants agent config to steal creds on folder open. cfgseed finds the line pointing to a remote loader. Zero-dep, evidence-first
+- [**citeguard**](https://github.com/xuange-hu/citeguard) — RAG citation grounding verifier — zero-dep, evidence-first, text/json
+- [**civet**](https://github.com/xuange-hu/civet) — Zero-dependency security auditor for GitHub Actions workflows — 36 rules, evidence-first, SARIF for CI, MCP server. No binaries, no PyYAML
+- [**composelint**](https://github.com/xuange-hu/composelint) — Audit docker-compose files for the lines where container isolation ends: privileged, mounted runtime sockets, bind-mounted /etc, plaintext secrets. Zero dependencies, line-accurate, SARIF
+- [**constant-time-audit**](https://github.com/xuange-hu/constant-time-audit) — Static heuristic auditor for timing side channels in cryptographic code — zero-dep, evidence-first, text/json
+- [**credplane**](https://github.com/xuange-hu/credplane) — credential-scope × egress-sink intersection auditor — zero-dep, evidence-first, text/json
+- [**cronlint**](https://github.com/xuange-hu/cronlint) — Zero-dependency crontab security auditor - 35 rules over three passes, byte offsets, SARIF for CI, MCP server
+- [**cryptoinv**](https://github.com/xuange-hu/cryptoinv) — crypto inventory with harvest-now risk grading — zero-dep, evidence-first, text/json
+- [**ctwatch**](https://github.com/xuange-hu/ctwatch) — Certificate Transparency watch: spot suspicious newly-issued certificates — zero-dep, evidence-first, text/json
+- [**dataleakscan**](https://github.com/xuange-hu/dataleakscan) — training-data PII and secret residue scanner — zero-dep, evidence-first, text/json
+- [**dataproof**](https://github.com/xuange-hu/dataproof) — Training-data provenance and license lineage verifier — zero-dep, evidence-first, text/json
+- [**dbcshadow**](https://github.com/xuange-hu/dbcshadow) — DBC message-id shadow conflict detector — zero-dep, evidence-first, text/json
+- [**deferredhook**](https://github.com/xuange-hu/deferredhook) — deferred tool-result round-trip trust detector — zero-dep, evidence-first, text/json
+- [**depconfuse**](https://github.com/xuange-hu/depconfuse) — dependency name confusion and typosquat detector — zero-dep, evidence-first, text/json
+- [**devdeck**](https://github.com/xuange-hu/devdeck) — 开发端口监管控制台：实时监控、一键释放被占用端口（CLI + Web UI）
+- [**docklint**](https://github.com/xuange-hu/docklint) — Zero-dependency security auditor for Dockerfiles, compose files and .dockerignore — three passes, evidence-first, SARIF for CI
+- [**domainbind**](https://github.com/xuange-hu/domainbind) — credential domain binding enforcement auditor — zero-dep, evidence-first, text/json
+- [**drillproof**](https://github.com/xuange-hu/drillproof) — backup restore drill verifier — zero-dep, evidence-first, text/json
+- [**eastwest**](https://github.com/xuange-hu/eastwest) — east-west segmentation over-permissiveness auditor — zero-dep, evidence-first, text/json
+- [**egressledger**](https://github.com/xuange-hu/egressledger) — agent network egress ledger and allowlist diff — zero-dep, evidence-first, text/json
+- [**entropy-lens**](https://github.com/xuange-hu/entropy-lens) — Byte-level Shannon entropy lens with a self-contained HTML heatmap — zero-dep, evidence-first, text/json
+- [**envlint**](https://github.com/xuange-hu/envlint) — Audit .env files for the mistakes that only show up in production: export prefixes, duplicate keys, unquoted values, credentials in URLs
+- [**firelint**](https://github.com/xuange-hu/firelint) — Zero-dependency firewall ruleset auditor for iptables, nftables and ufw - three passes (rules, chains, relations), evidence-first with line numbers, SARIF for CI
+- [**firmprint**](https://github.com/xuange-hu/firmprint) — Firmware identification engine — SoC/board detection from binaries, fail-closed, zero runtime deps. For IoT reverse engineering
+- [**flagward**](https://github.com/xuange-hu/flagward) — Feature flag lifecycle and safety auditor — zero-dep, evidence-first, text/json
+- [**flakehunt**](https://github.com/xuange-hu/flakehunt) — Flaky test quarantine and CI cost governor — zero-dep, evidence-first, text/json
+- [**gatecheck**](https://github.com/xuange-hu/gatecheck) — CI security gate effectiveness auditor — zero-dep, evidence-first, text/json
+- [**gitscrub**](https://github.com/xuange-hu/gitscrub) — Verify that secrets are truly purged from Git history, not just HEAD — zero-dep, evidence-first, text/json
+- [**graphqlshield**](https://github.com/xuange-hu/graphqlshield) — GraphQL query depth/cost guard — zero-dep, evidence-first, text/json
+- [**harvest**](https://github.com/xuange-hu/harvest) — harvest-now-decrypt-later risk matrix — zero-dep, evidence-first, text/json
+- [**headervet**](https://github.com/xuange-hu/headervet) — Zero-dependency HTTP security header auditor — nginx/Apache/Caddy/Express configs, response dumps and live URLs, three passes, evidence-first, SARIF for CI
+- [**hookplane**](https://github.com/xuange-hu/hookplane) — editor hook auto-loader detector (Claude Code / Cursor) — zero-dep, evidence-first, text/json
+- [**hookvet**](https://github.com/xuange-hu/hookvet) — Zero-dependency git hooks security auditor — 22 rules in three passes (scripts, hook configs, cross-file relations), evidence-first with line numbers and byte offsets, SARIF + MCP
+- [**hybridkex**](https://github.com/xuange-hu/hybridkex) — hybrid post-quantum key exchange coverage auditor — zero-dep, evidence-first, text/json
+- [**iamlint**](https://github.com/xuange-hu/iamlint) — AWS IAM policy audit with the line, column and bytes that prove each finding - 49 rules, a second pass that reads statements together, a lab, SARIF. Zero dependencies
+- [**instrinject**](https://github.com/xuange-hu/instrinject) — AI coding-agent instruction file injection detector — zero-dep, evidence-first, text/json
+- [**isolationgap**](https://github.com/xuange-hu/isolationgap) — tenant isolation boundary auditor — zero-dep, evidence-first, text/json
+- [**jwt-forensics**](https://github.com/xuange-hu/jwt-forensics) — Offline JWT inspection with weak-algorithm and key-confusion findings — zero-dep, evidence-first, text/json
+- [**killmap**](https://github.com/xuange-hu/killmap) — agent tool kill-switch coverage proof — zero-dep, evidence-first, text/json
+- [**kitdrift**](https://github.com/xuange-hu/kitdrift) — third-party agent-kit update poisoning detector — zero-dep, evidence-first, text/json
+- [**kubeguard**](https://github.com/xuange-hu/kubeguard) — Kubernetes manifest audit that reads relationships, not just objects: 37 deterministic rules across workloads, RBAC and cross-resource analysis. Zero dependencies, SARIF, MCP server
+- [**layerlint**](https://github.com/xuange-hu/layerlint) — Layer-aware Dockerfile audit — 32 deterministic rules, zero dependencies, SARIF for CI, MCP server
+- [**lockdrift**](https://github.com/xuange-hu/lockdrift) — lockfile vs manifest dependency drift auditor (two inputs) — zero-dep, evidence-first, text/json
+- [**logxray**](https://github.com/xuange-hu/logxray) — log redaction forensics — zero-dep, evidence-first, text/json
+- [**manifestvet**](https://github.com/xuange-hu/manifestvet) — Android manifest security audit: zero-dependency AXML reader, 40 rules over the surface another app can reach, byte offsets as evidence, SARIF + 7 MCP tools
+- [**mcplock**](https://github.com/xuange-hu/mcplock) — Capability lockfile and drift detection for MCP servers — snapshot tools/prompts/resources, classify breaking changes, gate CI
+- [**metabreach**](https://github.com/xuange-hu/metabreach) — cloud metadata SSRF encoding-bypass detector — zero-dep, evidence-first, text/json
+- [**minutesla**](https://github.com/xuange-hu/minutesla) — minute-scale containment SLA auditor — zero-dep, evidence-first, text/json
+- [**mnemovet**](https://github.com/xuange-hu/mnemovet) — Detect persistent prompt-injection in agent config/memory files — zero-dep, evidence-first, text/json
+- [**modelvet**](https://github.com/xuange-hu/modelvet) — AI model artifact supply-chain scanner — zero-dep, evidence-first, text/json
+- [**NexusAgent**](https://github.com/xuange-hu/NexusAgent) — Lightweight agent framework: memory tools, pluggable LLM adapters, tool registry. Minimal dependencies, easy to extend
+- [**NexusBot**](https://github.com/xuange-hu/NexusBot) — 个人数字档案 · 单文件静态站：公开版 + AES-256-GCM 加密档案版，零外部请求，GitHub Pages 在线
+- [**nginxvet**](https://github.com/xuange-hu/nginxvet) — Zero-dependency evidence-first nginx security auditor - 37 rules, 3-pass, add_header inheritance trap
+- [**obsgap**](https://github.com/xuange-hu/obsgap) — agent observability coverage gap detector — zero-dep, evidence-first, text/json
+- [**orphankey**](https://github.com/xuange-hu/orphankey) — orphan key and stale revocation detector — zero-dep, evidence-first, text/json
+- [**otp2clip**](https://github.com/xuange-hu/otp2clip) — 把邮箱验证码自动复制到剪贴板 — 多邮箱 IMAP 验证码监听器 / Auto-copy email OTP codes to clipboard (QQ/Gmail/163/Outlook/iCloud/any IMAP)
+- [**pathproof**](https://github.com/xuange-hu/pathproof) — Network reachability proof engine — zero-dep, evidence-first, text/json
+- [**pcaplens**](https://github.com/xuange-hu/pcaplens) — Read a pcap the way an LLM should: summary first, evidence always. Zero-dependency pcap/pcapng reader with a CLI and a 9-tool MCP server. No tshark required
+- [**permratchet**](https://github.com/xuange-hu/permratchet) — CI token permission ratchet regression detector — zero-dep, evidence-first, text/json
+- [**pickword-ime**](https://github.com/xuange-hu/pickword-ime) — Open-source Android IME that helps you learn a language while typing — offline word DB, pinyin, RIME export. GPL-3.0
+- [**pinsentry**](https://github.com/xuange-hu/pinsentry) — unpinned dependency and action reference sentinel — zero-dep, evidence-first, text/json
+- [**pivotpath**](https://github.com/xuange-hu/pivotpath) — shortest credential lateral-movement path finder — zero-dep, evidence-first, text/json
+- [**policy-ce-engine**](https://github.com/xuange-hu/policy-ce-engine) — Declarative CEP-style policy engine for agent tool-call sequences — zero-dep, evidence-first, text/json
+- [**pqscope**](https://github.com/xuange-hu/pqscope) — Post-quantum crypto migration radar: find RSA/ECC usage and rank migration — zero-dep, evidence-first, text/json
+- [**prompt-inject-lint**](https://github.com/xuange-hu/prompt-inject-lint) — Deterministic static detector for prompt injection and instruction override patterns — zero-dep, evidence-first, text/json
+- [**protoworm**](https://github.com/xuange-hu/protoworm) — prototype-pollution property-name detector (CVE-2026-103934) — zero-dep, evidence-first, text/json
+- [**quotasift**](https://github.com/xuange-hu/quotasift) — API quota and rate-limit fairness verifier — zero-dep, evidence-first, text/json
+- [**RAGShield**](https://github.com/xuange-hu/RAGShield) — RAG pipeline security linter: injection sinks, over-broad retrieval, PII exposure, missing filters and evals
+- [**rbacforge**](https://github.com/xuange-hu/rbacforge) — Forge least-privilege Kubernetes RBAC from observed access logs — zero-dep, evidence-first, text/json
+- [**recursecap**](https://github.com/xuange-hu/recursecap) — recursion depth cap auditor — zero-dep, evidence-first, text/json
+- [**redisvet**](https://github.com/xuange-hu/redisvet) — Zero-dependency Redis configuration auditor - three passes, last-wins aware, evidence-first with byte offsets and SARIF for CI
+- [**redline**](https://github.com/xuange-hu/redline) — prompt safety regression detector — zero-dep, evidence-first, text/json
+- [**redoslint**](https://github.com/xuange-hu/redoslint) — ReDoS audit that shows you the bytes — zero-dependency Python scanner with a hand-written regex parser, character-set algebra instead of shape matching, SARIF + 6 MCP tools
+- [**reprogap**](https://github.com/xuange-hu/reprogap) — reproducible build anti-pattern auditor — zero-dep, evidence-first, text/json
+- [**retentionmap**](https://github.com/xuange-hu/retentionmap) — cross-system retention policy consistency auditor — zero-dep, evidence-first, text/json
+- [**riwanji**](https://github.com/xuange-hu/riwanji) — 日理万机 · 数码产品百科全书（静态版：10,346 产品 / 106 品类 / 656 品牌）
+- [**rolegap**](https://github.com/xuange-hu/rolegap) — missing-authorization (CWE-862) endpoint detector — zero-dep, evidence-first, text/json
+- [**rotary**](https://github.com/xuange-hu/rotary) — Credential rotation proof engine — zero-dep, evidence-first, text/json
+- [**rustfence**](https://github.com/xuange-hu/rustfence) — Rust safety fence: audit unsafe blocks and FFI boundaries — zero-dep, evidence-first, text/json
+- [**sandboxdrift**](https://github.com/xuange-hu/sandboxdrift) — sandbox protection-mechanism failure detector — zero-dep, evidence-first, text/json
+- [**sbom-poison-diff**](https://github.com/xuange-hu/sbom-poison-diff) — Supply-chain poisoning signal diff between two SBOM snapshots — zero-dep, evidence-first, text/json
+- [**sbomkit**](https://github.com/xuange-hu/sbomkit) — Zero-dependency supply-chain vet for lockfiles: SBOM (CycloneDX + SPDX), SPDX license policy solving, manifest/lock drift, typosquat detection, PR-gate SBOM diffs
+- [**schemeshift**](https://github.com/xuange-hu/schemeshift) — non-HTTP URL scheme allowlist bypass detector — zero-dep, evidence-first, text/json
+- [**scopecreep**](https://github.com/xuange-hu/scopecreep) — OAuth/API permission scope creep analyzer — zero-dep, evidence-first, text/json
+- [**screen-translator**](https://github.com/xuange-hu/screen-translator) — Windows screenshot translator: hotkey capture to OCR to LLM translation with overlay. Privacy-first, local OCR option · ⭐ 1
+- [**secgraph**](https://github.com/xuange-hu/secgraph) — Cross-tool SARIF evidence graph: merge findings from many auditors into corroborated, traceable sites. Zero dependencies, text/JSON/DOT/self-contained HTML
+- [**seclint**](https://github.com/xuange-hu/seclint) — One command that runs every config auditor in the fleet and merges the evidence into a single SARIF report. Cross-engine corroboration: two independent parsers agreeing on the same line
+- [**secretsweep**](https://github.com/xuange-hu/secretsweep) — Zero-dependency credential leak scanner: 86 rules, entropy detection, placeholder triage, baseline diffs for PR gates, SARIF, MCP and a GitHub Action
+- [**seedkeytrace**](https://github.com/xuange-hu/seedkeytrace) — UDS seed-key algorithm family identifier from traces — zero-dep, evidence-first, text/json
+- [**sessionfix**](https://github.com/xuange-hu/sessionfix) — agent session tenant isolation breach detector — zero-dep, evidence-first, text/json
+- [**shadowapi**](https://github.com/xuange-hu/shadowapi) — Shadow API discovery from traffic vs declared spec — zero-dep, evidence-first, text/json
+- [**sigcover**](https://github.com/xuange-hu/sigcover) — release artifact signature coverage auditor — zero-dep, evidence-first, text/json
+- [**skillvet**](https://github.com/xuange-hu/skillvet) — Deterministic static security review for AI agent skills and MCP configs — 22 rules, zero-dependency core, SARIF for CI
+- [**specvet**](https://github.com/xuange-hu/specvet) — Deterministic security review for OpenAPI and Swagger documents — 36 rules mapped to the OWASP API Top 10 2023, zero dependencies, SARIF for CI
+- [**spfchain**](https://github.com/xuange-hu/spfchain) — SPF/DKIM/DMARC chain verifier — zero-dep, evidence-first, text/json
+- [**sshdguard**](https://github.com/xuange-hu/sshdguard) — Zero-dependency sshd_config security auditor — 45 rules in three passes (line, combination, Match scope), first-obtained-value-wins duplicate detection, evidence-first with byte offsets, SARIF, 6 MCP tools
+- [**sudolint**](https://github.com/xuange-hu/sudolint) — Zero-dependency sudoers security auditor - 41 rules, 3 passes (line / alias / last-match-wins), GTFOBins command classes, tag inheritance, evidence-first byte offsets, SARIF, MCP server. pip install sudolint
+- [**sysctlvet**](https://github.com/xuange-hu/sysctlvet) — Zero-dependency kernel parameter (sysctl) auditor - resolves which line wins the sysctl.d load order, 31 rules in three passes (settings, combos, relations), evidence-first, SARIF + 6 MCP tools
+- [**taintpath**](https://github.com/xuange-hu/taintpath) — Trace source-to-sink taint paths through configuration data flow — zero-dep, evidence-first, text/json
+- [**templatetrap**](https://github.com/xuange-hu/templatetrap) — LLM chat-template hidden instruction scanner — zero-dep, evidence-first, text/json
+- [**tenantbind**](https://github.com/xuange-hu/tenantbind) — cross-tenant binding / missing ownership detector — zero-dep, evidence-first, text/json
+- [**testdrop**](https://github.com/xuange-hu/testdrop) — AI-generated PR test deletion and skip detector — zero-dep, evidence-first, text/json
+- [**tfguard**](https://github.com/xuange-hu/tfguard) — Terraform / OpenTofu configuration audit: 40 rules over an HCL2 parser written from scratch, credential tracing and cross-block relationships. Zero dependencies, SARIF, MCP server
+- [**timeline-forge**](https://github.com/xuange-hu/timeline-forge) — Multi-source forensic timeline builder with clock-skew correction and evidence-preserving output — zero-dep, evidence-first, text/json
+- [**tlslint**](https://github.com/xuange-hu/tlslint) — TLS and X.509 audit with the bytes that prove each finding — 43 rules, a DER reader written from scratch, a local lab server, SARIF. Zero dependencies
+- [**tokenledger**](https://github.com/xuange-hu/tokenledger) — LLM agent token/cost governance ledger — zero-dep, evidence-first, text/json
+- [**tokenscope**](https://github.com/xuange-hu/tokenscope) — credential scope and lifetime risk matrix — zero-dep, evidence-first, text/json
+- [**topicblast**](https://github.com/xuange-hu/topicblast) — MQTT topic ACL blast-radius verifier — zero-dep, evidence-first, text/json
+- [**trailseal**](https://github.com/xuange-hu/trailseal) — agent tool-trace tamper seal and integrity proof — zero-dep, evidence-first, text/json
+- [**ttlbreach**](https://github.com/xuange-hu/ttlbreach) — data retention TTL policy breach verifier — zero-dep, evidence-first, text/json
+- [**ttllens**](https://github.com/xuange-hu/ttllens) — data lifetime and retention policy verifier — zero-dep, evidence-first, text/json
+- [**typesmuggle**](https://github.com/xuange-hu/typesmuggle) — tool-result type confusion into file objects (CVE-2026-149781) — zero-dep, evidence-first, text/json
+- [**udsoracle**](https://github.com/xuange-hu/udsoracle) — Infer ECU UDS session state machine from ISO-TP/UDS message traces — zero-dep, evidence-first, text/json
+- [**unitlint**](https://github.com/xuange-hu/unitlint) — Audit systemd units the way systemd assembles them: search-path priority, drop-ins, /etc overrides, and which file set a directive last. 44 rules, byte-offset evidence, SARIF, zero dependencies
+- [**updateproof**](https://github.com/xuange-hu/updateproof) — agent-kit update provenance verifier — zero-dep, evidence-first, text/json
+- [**upgradelens**](https://github.com/xuange-hu/upgradelens) — dependency upgrade risk decomposition — zero-dep, evidence-first, text/json
+- [**vehsec**](https://github.com/xuange-hu/vehsec) — Vehicle security toolkit — CAN bus, UDS, J1939, ICSim bridge & Textual TUI for automotive security research
+- [**versionback**](https://github.com/xuange-hu/versionback) — update version-regression detector — zero-dep, evidence-first, text/json
+- [**vibe-debt**](https://github.com/xuange-hu/vibe-debt) — AI code-debt scorer CLI — measures maintainability risk of AI-generated code across 12+ dimensions. Dogfood your own repo
+- [**vibe-receipt**](https://github.com/xuange-hu/vibe-receipt) — A receipt for what your AI coding agent actually did — local-first, zero-dependency evidence checker for Claude Code and Codex sessions
+- [**wasmseal**](https://github.com/xuange-hu/wasmseal) — WebAssembly capability seal: import/export surface and privilege audit — zero-dep, evidence-first, text/json
+- [**winproof**](https://github.com/xuange-hu/winproof) — Windows evidence-integrity toolkit — 18 rules, 90 assertions, cryptographic proof of system state. For DFIR & audits
+- [**workflowlint**](https://github.com/xuange-hu/workflowlint) — Audit GitHub Actions workflows for the twelve mistakes that leak secrets — pull_request_target checkouts, script injection via event payloads, mutable refs next to OIDC, write-all tokens. SARIF, line numbers, 36 tests
+- [**wormsign**](https://github.com/xuange-hu/wormsign) — agent-config worm signature detector — zero-dep, evidence-first, text/json
+- [**xuange-hu**](https://github.com/xuange-hu/xuange-hu) — CS student @ WUST — vehicle security CTF tooling and zero-dependency AI-agent/supply-chain security scanners

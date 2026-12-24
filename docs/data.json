@@ -1,0 +1,2692 @@
+[
+ {
+  "name": "agent-scan",
+  "desc": "Zero-dependency MCP/Agent security scanner — 30+ rules for prompt injection, tool abuse & secret leakage. Drop-in CI gate.",
+  "topics": [
+   "agent-security",
+   "agent-skills",
+   "ai-agents",
+   "ai-security",
+   "claude-code",
+   "code-scanning",
+   "cursor",
+   "devtools",
+   "linter",
+   "llm-security",
+   "mcp",
+   "model-context-protocol",
+   "prompt-injection",
+   "red-team",
+   "sarif",
+   "security",
+   "security-scanner",
+   "static-analysis",
+   "supply-chain-security",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/agent-scan",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "algoswap",
+  "desc": "crypto-agility and algorithm hardcoding auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/algoswap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "approvalgap",
+  "desc": "agent high-risk action approval gap detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/approvalgap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "aspathlens",
+  "desc": "BGP route policy anomaly detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/aspathlens",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "attest-chain",
+  "desc": "Offline SLSA/in-toto provenance consistency verifier with named checks — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/attest-chain",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "authchain",
+  "desc": "delegated authorization-chain integrity detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "authentication",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/authchain",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "badgebond",
+  "desc": "README badge count vs collected test count bond — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/badgebond",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "bilibili-video-crawler",
+  "desc": "Bilibili crawler with WBI signing, rate-limit-aware retry, and SQLite persistence. Download videos & metadata.",
+  "topics": [
+   "asyncio",
+   "bangumi",
+   "bilibili",
+   "cli",
+   "concurrency",
+   "cookie-management",
+   "crawler",
+   "danmaku",
+   "data-collection",
+   "http-client",
+   "python",
+   "rate-limiting",
+   "scraper",
+   "sqlite",
+   "video-downloader",
+   "video-metadata",
+   "wbi-signing"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/bilibili-video-crawler",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "blast-radius",
+  "desc": "Worst-case reachable resource graph from a leaked credential, with shortest grant paths — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/blast-radius",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "bpfwarden",
+  "desc": "Static security audit of eBPF C programs: helpers, maps, privileges — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "ebpf",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/bpfwarden",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "breakout",
+  "desc": "agent sandbox escape trace detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/breakout",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "buildsecret",
+  "desc": "CI build-time secret injection timing auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/buildsecret",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "canary-config-diff",
+  "desc": "Semantic config diff ignoring comments, order and formatting noise — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "automotive",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/canary-config-diff",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "cbomdiff",
+  "desc": "cryptographic bill-of-materials regression detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/cbomdiff",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "certclock",
+  "desc": "PQC certificate migration deadline auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "pki",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/certclock",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "cfgseed",
+  "desc": "AI Hulud worm plants agent config to steal creds on folder open. cfgseed finds the line pointing to a remote loader. Zero-dep, evidence-first.",
+  "topics": [
+   "ai-agent",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/cfgseed",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "citeguard",
+  "desc": "RAG citation grounding verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/citeguard",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "civet",
+  "desc": "Zero-dependency security auditor for GitHub Actions workflows — 36 rules, evidence-first, SARIF for CI, MCP server. No binaries, no PyYAML.",
+  "topics": [
+   "appsec",
+   "ci-cd",
+   "cicd",
+   "devops",
+   "devsecops",
+   "github-actions",
+   "github-actions-security",
+   "linter",
+   "mcp",
+   "model-context-protocol",
+   "pwn-request",
+   "python",
+   "sarif",
+   "security",
+   "security-scanner",
+   "static-analysis",
+   "supply-chain-security",
+   "vulnerability-scanner",
+   "workflow",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/civet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "composelint",
+  "desc": "Audit docker-compose files for the lines where container isolation ends: privileged, mounted runtime sockets, bind-mounted /etc, plaintext secrets. Zero dependencies, line-accurate, SARIF.",
+  "topics": [
+   "cli",
+   "container-security",
+   "devsecops",
+   "docker",
+   "docker-compose",
+   "linter",
+   "python",
+   "security",
+   "static-analysis",
+   "yaml"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/composelint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "constant-time-audit",
+  "desc": "Static heuristic auditor for timing side channels in cryptographic code — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/constant-time-audit",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "credplane",
+  "desc": "credential-scope × egress-sink intersection auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "credentials",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/credplane",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "cronlint",
+  "desc": "Zero-dependency crontab security auditor - 35 rules over three passes, byte offsets, SARIF for CI, MCP server",
+  "topics": [
+   "cron",
+   "crontab",
+   "devsecops",
+   "linter",
+   "linux",
+   "python",
+   "sarif",
+   "security"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/cronlint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "cryptoinv",
+  "desc": "crypto inventory with harvest-now risk grading — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "cryptography",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/cryptoinv",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "ctwatch",
+  "desc": "Certificate Transparency watch: spot suspicious newly-issued certificates — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/ctwatch",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "dataleakscan",
+  "desc": "training-data PII and secret residue scanner — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "automotive",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/dataleakscan",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "dataproof",
+  "desc": "Training-data provenance and license lineage verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/dataproof",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "dbcshadow",
+  "desc": "DBC message-id shadow conflict detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/dbcshadow",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "deferredhook",
+  "desc": "deferred tool-result round-trip trust detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/deferredhook",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "depconfuse",
+  "desc": "dependency name confusion and typosquat detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/depconfuse",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "devdeck",
+  "desc": "开发端口监管控制台：实时监控、一键释放被占用端口（CLI + Web UI）",
+  "topics": [
+   "cli",
+   "developer-tools",
+   "devops",
+   "localhost",
+   "port-manager",
+   "python",
+   "web-ui"
+  ],
+  "stars": 0,
+  "lang": "TypeScript",
+  "url": "https://github.com/xuange-hu/devdeck",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "docklint",
+  "desc": "Zero-dependency security auditor for Dockerfiles, compose files and .dockerignore — three passes, evidence-first, SARIF for CI.",
+  "topics": [
+   "containers",
+   "devsecops",
+   "docker",
+   "linter",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/docklint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "domainbind",
+  "desc": "credential domain binding enforcement auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/domainbind",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "drillproof",
+  "desc": "backup restore drill verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/drillproof",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "eastwest",
+  "desc": "east-west segmentation over-permissiveness auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/eastwest",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "egressledger",
+  "desc": "agent network egress ledger and allowlist diff — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/egressledger",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "entropy-lens",
+  "desc": "Byte-level Shannon entropy lens with a self-contained HTML heatmap — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/entropy-lens",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "envlint",
+  "desc": "Audit .env files for the mistakes that only show up in production: export prefixes, duplicate keys, unquoted values, credentials in URLs",
+  "topics": [
+   "cli",
+   "configuration",
+   "devsecops",
+   "dotenv",
+   "env",
+   "linter",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/envlint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "firelint",
+  "desc": "Zero-dependency firewall ruleset auditor for iptables, nftables and ufw - three passes (rules, chains, relations), evidence-first with line numbers, SARIF for CI.",
+  "topics": [
+   "audit",
+   "best-practices",
+   "cli",
+   "compliance",
+   "devsecops",
+   "firewall",
+   "hardening",
+   "iptables",
+   "linter",
+   "linux",
+   "mcp",
+   "network-security",
+   "nftables",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis",
+   "sysadmin",
+   "ufw",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/firelint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "firmprint",
+  "desc": "Firmware identification engine — SoC/board detection from binaries, fail-closed, zero runtime deps. For IoT reverse engineering.",
+  "topics": [
+   "arm",
+   "binary-analysis",
+   "binary-fingerprinting",
+   "cli",
+   "cortex-m",
+   "embedded",
+   "entropy",
+   "evidence-based",
+   "file-format",
+   "firmware",
+   "firmware-analysis",
+   "identification",
+   "iot",
+   "magic-bytes",
+   "python",
+   "reverse-engineering",
+   "security",
+   "security-research",
+   "soc",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/firmprint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "flagward",
+  "desc": "Feature flag lifecycle and safety auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/flagward",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "flakehunt",
+  "desc": "Flaky test quarantine and CI cost governor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/flakehunt",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "gatecheck",
+  "desc": "CI security gate effectiveness auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/gatecheck",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "gitscrub",
+  "desc": "Verify that secrets are truly purged from Git history, not just HEAD — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/gitscrub",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "graphqlshield",
+  "desc": "GraphQL query depth/cost guard — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/graphqlshield",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "harvest",
+  "desc": "harvest-now-decrypt-later risk matrix — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/harvest",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "headervet",
+  "desc": "Zero-dependency HTTP security header auditor — nginx/Apache/Caddy/Express configs, response dumps and live URLs, three passes, evidence-first, SARIF for CI.",
+  "topics": [
+   "apache",
+   "caddy",
+   "ci",
+   "clickjacking",
+   "cors",
+   "csp",
+   "devsecops",
+   "express",
+   "headers",
+   "hsts",
+   "http",
+   "linter",
+   "mcp",
+   "nginx",
+   "nodejs",
+   "owasp",
+   "sarif",
+   "security",
+   "static-analysis",
+   "web-security"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/headervet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "hookplane",
+  "desc": "editor hook auto-loader detector (Claude Code / Cursor) — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/hookplane",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "hookvet",
+  "desc": "Zero-dependency git hooks security auditor — 22 rules in three passes (scripts, hook configs, cross-file relations), evidence-first with line numbers and byte offsets, SARIF + MCP.",
+  "topics": [
+   "audit",
+   "ci",
+   "code-review",
+   "devsecops",
+   "git",
+   "git-hooks",
+   "hook",
+   "husky",
+   "lefthook",
+   "linter",
+   "mcp",
+   "pre-commit",
+   "python",
+   "sarif",
+   "security",
+   "security-auditor",
+   "software-supply-chain",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/hookvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "hybridkex",
+  "desc": "hybrid post-quantum key exchange coverage auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/hybridkex",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "iamlint",
+  "desc": "AWS IAM policy audit with the line, column and bytes that prove each finding - 49 rules, a second pass that reads statements together, a lab, SARIF. Zero dependencies.",
+  "topics": [
+   "aws",
+   "aws-security",
+   "cli",
+   "cloud-security",
+   "confused-deputy",
+   "devsecops",
+   "iam",
+   "iam-policy",
+   "infosec",
+   "least-privilege",
+   "linter",
+   "mcp",
+   "model-context-protocol",
+   "policy-as-code",
+   "privilege-escalation",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/iamlint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "instrinject",
+  "desc": "AI coding-agent instruction file injection detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/instrinject",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "isolationgap",
+  "desc": "tenant isolation boundary auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/isolationgap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "jwt-forensics",
+  "desc": "Offline JWT inspection with weak-algorithm and key-confusion findings — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/jwt-forensics",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "killmap",
+  "desc": "agent tool kill-switch coverage proof — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "llm-security",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/killmap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "kitdrift",
+  "desc": "third-party agent-kit update poisoning detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/kitdrift",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "kubeguard",
+  "desc": "Kubernetes manifest audit that reads relationships, not just objects: 37 deterministic rules across workloads, RBAC and cross-resource analysis. Zero dependencies, SARIF, MCP server.",
+  "topics": [
+   "admission-control",
+   "ci",
+   "cloud-native",
+   "container-security",
+   "devsecops",
+   "k8s",
+   "kubernetes",
+   "kubernetes-security",
+   "linter",
+   "mcp",
+   "model-context-protocol",
+   "networkpolicy",
+   "python",
+   "rbac",
+   "sarif",
+   "security",
+   "static-analysis",
+   "supply-chain-security",
+   "workload-security",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/kubeguard",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "layerlint",
+  "desc": "Layer-aware Dockerfile audit — 32 deterministic rules, zero dependencies, SARIF for CI, MCP server",
+  "topics": [
+   "container-security",
+   "devsecops",
+   "dockerfile",
+   "linter",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/layerlint",
+  "updated": "2026-12-16"
+ },
+ {
+  "name": "lockdrift",
+  "desc": "lockfile vs manifest dependency drift auditor (two inputs) — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/lockdrift",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "logxray",
+  "desc": "log redaction forensics — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/logxray",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "manifestvet",
+  "desc": "Android manifest security audit: zero-dependency AXML reader, 40 rules over the surface another app can reach, byte offsets as evidence, SARIF + 7 MCP tools.",
+  "topics": [
+   "android",
+   "android-security",
+   "androidmanifest",
+   "apk",
+   "appsec",
+   "axml",
+   "ci",
+   "cli",
+   "content-provider",
+   "deep-links",
+   "devsecops",
+   "linter",
+   "mcp",
+   "mcp-server",
+   "mobile-security",
+   "python",
+   "sarif",
+   "security-tools",
+   "static-analysis",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/manifestvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "mcplock",
+  "desc": "Capability lockfile and drift detection for MCP servers — snapshot tools/prompts/resources, classify breaking changes, gate CI.",
+  "topics": [
+   "agent-security",
+   "ai-security",
+   "capability-diff",
+   "ci",
+   "claude",
+   "cursor",
+   "devsecops",
+   "drift-detection",
+   "llm-security",
+   "lockfile",
+   "mcp",
+   "mcpserver",
+   "model-context-protocol",
+   "python",
+   "rug-pull",
+   "sarif",
+   "static-analysis",
+   "supply-chain-security",
+   "tool-poisoning",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/mcplock",
+  "updated": "2026-12-14"
+ },
+ {
+  "name": "metabreach",
+  "desc": "cloud metadata SSRF encoding-bypass detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/metabreach",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "minutesla",
+  "desc": "minute-scale containment SLA auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/minutesla",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "mnemovet",
+  "desc": "Detect persistent prompt-injection in agent config/memory files — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/mnemovet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "modelvet",
+  "desc": "AI model artifact supply-chain scanner — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/modelvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "NexusAgent",
+  "desc": "Lightweight agent framework: memory tools, pluggable LLM adapters, tool registry. Minimal dependencies, easy to extend.",
+  "topics": [
+   "agent-framework",
+   "agent-memory",
+   "ai-agent",
+   "cli",
+   "context-management",
+   "framework",
+   "lightweight",
+   "llm",
+   "llm-agents",
+   "local-first",
+   "mcp-client",
+   "memory",
+   "minimal-dependencies",
+   "plugin-architecture",
+   "python",
+   "tool-use"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/NexusAgent",
+  "updated": "2026-10-24"
+ },
+ {
+  "name": "NexusBot",
+  "desc": "个人数字档案 · 单文件静态站：公开版 + AES-256-GCM 加密档案版，零外部请求，GitHub Pages 在线",
+  "topics": [
+   "aes-gcm",
+   "digital-archive",
+   "encrypted-archive",
+   "github-pages",
+   "personal-site",
+   "pwa",
+   "single-file",
+   "static-site",
+   "vanilla-javascript",
+   "web-crypto"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/NexusBot",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "nginxvet",
+  "desc": "Zero-dependency evidence-first nginx security auditor - 37 rules, 3-pass, add_header inheritance trap",
+  "topics": [
+   "ci",
+   "config-security",
+   "devops",
+   "devsecops",
+   "evidence-first",
+   "github-actions",
+   "linter",
+   "llm-agent",
+   "mcp",
+   "model-context-protocol",
+   "nginx",
+   "nginx-config",
+   "python",
+   "sarif",
+   "sast",
+   "security",
+   "security-audit",
+   "static-analysis",
+   "web-server",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/nginxvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "obsgap",
+  "desc": "agent observability coverage gap detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/obsgap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "orphankey",
+  "desc": "orphan key and stale revocation detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/orphankey",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "otp2clip",
+  "desc": "把邮箱验证码自动复制到剪贴板 — 多邮箱 IMAP 验证码监听器 / Auto-copy email OTP codes to clipboard (QQ/Gmail/163/Outlook/iCloud/any IMAP)",
+  "topics": [
+   "2fa",
+   "automation",
+   "cli",
+   "clipboard",
+   "email",
+   "imap",
+   "otp",
+   "python"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/otp2clip",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "pathproof",
+  "desc": "Network reachability proof engine — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/pathproof",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "pcaplens",
+  "desc": "Read a pcap the way an LLM should: summary first, evidence always. Zero-dependency pcap/pcapng reader with a CLI and a 9-tool MCP server. No tshark required.",
+  "topics": [
+   "cli",
+   "dfir",
+   "dns",
+   "http",
+   "incident-response",
+   "mcp-server",
+   "model-context-protocol",
+   "network-forensics",
+   "packet-analysis",
+   "packet-capture",
+   "packet-parser",
+   "pcap",
+   "pcapng",
+   "python",
+   "security",
+   "tls",
+   "tshark",
+   "wireshark",
+   "wireshark-dissector",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/pcaplens",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "permratchet",
+  "desc": "CI token permission ratchet regression detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/permratchet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "pickword-ime",
+  "desc": "Open-source Android IME that helps you learn a language while typing — offline word DB, pinyin, RIME export. GPL-3.0.",
+  "topics": [
+   "android",
+   "android-ime",
+   "chinese-input-method",
+   "gpl",
+   "ime",
+   "input-method",
+   "java",
+   "keyboard",
+   "language-input",
+   "language-learning",
+   "mobile",
+   "offline",
+   "open-source",
+   "pinyin",
+   "privacy",
+   "rime",
+   "trime",
+   "typing",
+   "typing-practice",
+   "vocabulary"
+  ],
+  "stars": 0,
+  "lang": "Java",
+  "url": "https://github.com/xuange-hu/pickword-ime",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "pinsentry",
+  "desc": "unpinned dependency and action reference sentinel — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/pinsentry",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "pivotpath",
+  "desc": "shortest credential lateral-movement path finder — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "authentication",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/pivotpath",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "policy-ce-engine",
+  "desc": "Declarative CEP-style policy engine for agent tool-call sequences — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/policy-ce-engine",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "pqscope",
+  "desc": "Post-quantum crypto migration radar: find RSA/ECC usage and rank migration — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/pqscope",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "prompt-inject-lint",
+  "desc": "Deterministic static detector for prompt injection and instruction override patterns — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "llm-security",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/prompt-inject-lint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "protoworm",
+  "desc": "prototype-pollution property-name detector (CVE-2026-103934) — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/protoworm",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "quotasift",
+  "desc": "API quota and rate-limit fairness verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/quotasift",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "RAGShield",
+  "desc": "RAG pipeline security linter: injection sinks, over-broad retrieval, PII exposure, missing filters and evals.",
+  "topics": [],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/RAGShield",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "rbacforge",
+  "desc": "Forge least-privilege Kubernetes RBAC from observed access logs — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/rbacforge",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "recursecap",
+  "desc": "recursion depth cap auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/recursecap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "redisvet",
+  "desc": "Zero-dependency Redis configuration auditor - three passes, last-wins aware, evidence-first with byte offsets and SARIF for CI.",
+  "topics": [
+   "ci-cd",
+   "claude-code",
+   "configuration-audit",
+   "cursor",
+   "devsecops",
+   "evidence-based",
+   "hardening",
+   "include-graph",
+   "infosec",
+   "last-wins",
+   "linter",
+   "mcp",
+   "mcp-server",
+   "python",
+   "redis",
+   "redis-security",
+   "sarif",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/redisvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "redline",
+  "desc": "prompt safety regression detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/redline",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "redoslint",
+  "desc": "ReDoS audit that shows you the bytes — zero-dependency Python scanner with a hand-written regex parser, character-set algebra instead of shape matching, SARIF + 6 MCP tools.",
+  "topics": [
+   "backtracking",
+   "catastrophic-backtracking",
+   "ci",
+   "code-audit",
+   "codeql",
+   "denial-of-service",
+   "devsecops",
+   "dos",
+   "github-actions",
+   "mcp",
+   "model-context-protocol",
+   "python",
+   "redos",
+   "regex",
+   "regular-expression",
+   "sarif",
+   "sast",
+   "security",
+   "static-analysis",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/redoslint",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "reprogap",
+  "desc": "reproducible build anti-pattern auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/reprogap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "retentionmap",
+  "desc": "cross-system retention policy consistency auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/retentionmap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "riwanji",
+  "desc": "日理万机 · 数码产品百科全书（静态版：10,346 产品 / 106 品类 / 656 品牌）",
+  "topics": [
+   "catalog",
+   "comparison-tool",
+   "digital-products",
+   "encyclopedia",
+   "gitee-pages",
+   "no-dependencies",
+   "product-database",
+   "shopping-guide",
+   "specifications",
+   "static-site",
+   "tech-specs",
+   "vanilla-javascript"
+  ],
+  "stars": 0,
+  "lang": "HTML",
+  "url": "https://github.com/xuange-hu/riwanji",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "rolegap",
+  "desc": "missing-authorization (CWE-862) endpoint detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "rbac",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/rolegap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "rotary",
+  "desc": "Credential rotation proof engine — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/rotary",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "rustfence",
+  "desc": "Rust safety fence: audit unsafe blocks and FFI boundaries — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "terraform",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/rustfence",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "sandboxdrift",
+  "desc": "sandbox protection-mechanism failure detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "sandbox",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sandboxdrift",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "sbom-poison-diff",
+  "desc": "Supply-chain poisoning signal diff between two SBOM snapshots — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "sbom",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sbom-poison-diff",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "sbomkit",
+  "desc": "Zero-dependency supply-chain vet for lockfiles: SBOM (CycloneDX + SPDX), SPDX license policy solving, manifest/lock drift, typosquat detection, PR-gate SBOM diffs",
+  "topics": [
+   "ci",
+   "cyclonedx",
+   "dependency-audit",
+   "devsecops",
+   "license-compliance",
+   "lockfile",
+   "mcp",
+   "open-source",
+   "oss-compliance",
+   "python",
+   "sarif",
+   "sbom",
+   "security-tools",
+   "software-composition-analysis",
+   "spdx",
+   "static-analysis",
+   "supply-chain-security",
+   "typosquat",
+   "vulnerability-management",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sbomkit",
+  "updated": "2026-12-14"
+ },
+ {
+  "name": "schemeshift",
+  "desc": "non-HTTP URL scheme allowlist bypass detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/schemeshift",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "scopecreep",
+  "desc": "OAuth/API permission scope creep analyzer — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/scopecreep",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "screen-translator",
+  "desc": "Windows screenshot translator: hotkey capture to OCR to LLM translation with overlay. Privacy-first, local OCR option.",
+  "topics": [
+   "desktop",
+   "desktop-app",
+   "hotkey",
+   "local-llm",
+   "ocr",
+   "offline",
+   "overlay",
+   "privacy",
+   "productivity",
+   "pyside6",
+   "python",
+   "qt",
+   "real-time-translation",
+   "screenshot",
+   "screenshot-ocr",
+   "tesseract",
+   "translator",
+   "windows",
+   "windows-app"
+  ],
+  "stars": 1,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/screen-translator",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "secgraph",
+  "desc": "Cross-tool SARIF evidence graph: merge findings from many auditors into corroborated, traceable sites. Zero dependencies, text/JSON/DOT/self-contained HTML",
+  "topics": [
+   "devsecops",
+   "graph",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/secgraph",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "seclint",
+  "desc": "One command that runs every config auditor in the fleet and merges the evidence into a single SARIF report. Cross-engine corroboration: two independent parsers agreeing on the same line.",
+  "topics": [
+   "config-audit",
+   "cron",
+   "devsecops",
+   "docker-compose",
+   "dockerfile",
+   "github-action",
+   "linter",
+   "python",
+   "sarif",
+   "security",
+   "security-tools",
+   "sshd",
+   "static-analysis",
+   "tls"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/seclint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "secretsweep",
+  "desc": "Zero-dependency credential leak scanner: 86 rules, entropy detection, placeholder triage, baseline diffs for PR gates, SARIF, MCP and a GitHub Action",
+  "topics": [
+   "devsecops",
+   "dotenv",
+   "linter",
+   "python",
+   "sarif",
+   "scanner",
+   "secrets",
+   "security"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/secretsweep",
+  "updated": "2026-12-16"
+ },
+ {
+  "name": "seedkeytrace",
+  "desc": "UDS seed-key algorithm family identifier from traces — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/seedkeytrace",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "sessionfix",
+  "desc": "agent session tenant isolation breach detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sessionfix",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "shadowapi",
+  "desc": "Shadow API discovery from traffic vs declared spec — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/shadowapi",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "sigcover",
+  "desc": "release artifact signature coverage auditor — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "signing",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sigcover",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "skillvet",
+  "desc": "Deterministic static security review for AI agent skills and MCP configs — 22 rules, zero-dependency core, SARIF for CI.",
+  "topics": [
+   "agent-security",
+   "ai-security",
+   "claude-code",
+   "cursor",
+   "linter",
+   "llm",
+   "mcp",
+   "mcp-security",
+   "model-context-protocol",
+   "prompt-injection",
+   "python",
+   "sarif",
+   "secret-scanning",
+   "security",
+   "skill-security",
+   "skills",
+   "static-analysis",
+   "supply-chain-security",
+   "trojan-source",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/skillvet",
+  "updated": "2026-12-14"
+ },
+ {
+  "name": "specvet",
+  "desc": "Deterministic security review for OpenAPI and Swagger documents — 36 rules mapped to the OWASP API Top 10 2023, zero dependencies, SARIF for CI.",
+  "topics": [
+   "api",
+   "api-security",
+   "appsec",
+   "ci",
+   "contract-testing",
+   "devsecops",
+   "linter",
+   "mcp",
+   "model-context-protocol",
+   "openapi",
+   "owasp",
+   "owasp-api-top10",
+   "python",
+   "rest",
+   "sarif",
+   "security",
+   "shift-left",
+   "static-analysis",
+   "swagger",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/specvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "spfchain",
+  "desc": "SPF/DKIM/DMARC chain verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "supply-chain",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/spfchain",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "sshdguard",
+  "desc": "Zero-dependency sshd_config security auditor — 45 rules in three passes (line, combination, Match scope), first-obtained-value-wins duplicate detection, evidence-first with byte offsets, SARIF, 6 MCP tools.",
+  "topics": [
+   "devsecops",
+   "hardening",
+   "linter",
+   "python",
+   "sarif",
+   "security",
+   "ssh",
+   "sshd"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sshdguard",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "sudolint",
+  "desc": "Zero-dependency sudoers security auditor - 41 rules, 3 passes (line / alias / last-match-wins), GTFOBins command classes, tag inheritance, evidence-first byte offsets, SARIF, MCP server. pip install sudolint",
+  "topics": [
+   "access-control",
+   "audit",
+   "command-line-tool",
+   "devops",
+   "devsecops",
+   "gtfobins",
+   "hardening",
+   "least-privilege",
+   "linter",
+   "linux",
+   "mcp",
+   "nopasswd",
+   "privilege-escalation",
+   "sarif",
+   "security",
+   "security-audit",
+   "static-analysis",
+   "sudo",
+   "sudoers",
+   "sysadmin"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sudolint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "sysctlvet",
+  "desc": "Zero-dependency kernel parameter (sysctl) auditor - resolves which line wins the sysctl.d load order, 31 rules in three passes (settings, combos, relations), evidence-first, SARIF + 6 MCP tools",
+  "topics": [
+   "audit",
+   "cis-benchmark",
+   "cli",
+   "compliance",
+   "configuration-audit",
+   "devsecops",
+   "hardening",
+   "kernel",
+   "kernel-hardening",
+   "linter",
+   "linux",
+   "linux-audit",
+   "linux-security",
+   "mcp",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis",
+   "sysctl",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/sysctlvet",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "taintpath",
+  "desc": "Trace source-to-sink taint paths through configuration data flow — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/taintpath",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "templatetrap",
+  "desc": "LLM chat-template hidden instruction scanner — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/templatetrap",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "tenantbind",
+  "desc": "cross-tenant binding / missing ownership detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/tenantbind",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "testdrop",
+  "desc": "AI-generated PR test deletion and skip detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/testdrop",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "tfguard",
+  "desc": "Terraform / OpenTofu configuration audit: 40 rules over an HCL2 parser written from scratch, credential tracing and cross-block relationships. Zero dependencies, SARIF, MCP server",
+  "topics": [
+   "aws",
+   "cicd",
+   "cloud-security",
+   "devsecops",
+   "hcl",
+   "iac",
+   "infrastructure-as-code",
+   "linter",
+   "mcp",
+   "model-context-protocol",
+   "opa",
+   "opentofu",
+   "python",
+   "sarif",
+   "security",
+   "shift-left",
+   "static-analysis",
+   "supply-chain",
+   "terraform",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/tfguard",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "timeline-forge",
+  "desc": "Multi-source forensic timeline builder with clock-skew correction and evidence-preserving output — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/timeline-forge",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "tlslint",
+  "desc": "TLS and X.509 audit with the bytes that prove each finding — 43 rules, a DER reader written from scratch, a local lab server, SARIF. Zero dependencies.",
+  "topics": [
+   "certificates",
+   "devsecops",
+   "openssl",
+   "python",
+   "sarif",
+   "scanner",
+   "security",
+   "tls"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/tlslint",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "tokenledger",
+  "desc": "LLM agent token/cost governance ledger — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/tokenledger",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "tokenscope",
+  "desc": "credential scope and lifetime risk matrix — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/tokenscope",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "topicblast",
+  "desc": "MQTT topic ACL blast-radius verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/topicblast",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "trailseal",
+  "desc": "agent tool-trace tamper seal and integrity proof — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "ai-security",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/trailseal",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "ttlbreach",
+  "desc": "data retention TTL policy breach verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/ttlbreach",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "ttllens",
+  "desc": "data lifetime and retention policy verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/ttllens",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "typesmuggle",
+  "desc": "tool-result type confusion into file objects (CVE-2026-149781) — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/typesmuggle",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "udsoracle",
+  "desc": "Infer ECU UDS session state machine from ISO-TP/UDS message traces — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "automotive",
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/udsoracle",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "unitlint",
+  "desc": "Audit systemd units the way systemd assembles them: search-path priority, drop-ins, /etc overrides, and which file set a directive last. 44 rules, byte-offset evidence, SARIF, zero dependencies.",
+  "topics": [
+   "audit",
+   "ci-cd",
+   "cli",
+   "configuration-management",
+   "container-security",
+   "devsecops",
+   "devsecops-tools",
+   "hardening",
+   "linter",
+   "linux-hardening",
+   "mcp",
+   "privilege-escalation",
+   "python",
+   "sarif",
+   "security-audit",
+   "security-tools",
+   "static-analysis",
+   "systemd",
+   "systemd-units",
+   "zero-dependencies"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/unitlint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "updateproof",
+  "desc": "agent-kit update provenance verifier — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/updateproof",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "upgradelens",
+  "desc": "dependency upgrade risk decomposition — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/upgradelens",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "vehsec",
+  "desc": "Vehicle security toolkit — CAN bus, UDS, J1939, ICSim bridge & Textual TUI for automotive security research.",
+  "topics": [
+   "automotive",
+   "automotive-security",
+   "can-bus",
+   "car-hacking",
+   "cli",
+   "ctf",
+   "doip",
+   "ecu",
+   "isotp",
+   "j1939",
+   "mcp",
+   "model-context-protocol",
+   "obd2",
+   "python",
+   "security",
+   "security-research",
+   "tui",
+   "uds",
+   "unified-diagnostic-services",
+   "vehicle-security"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/vehsec",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "versionback",
+  "desc": "update version-regression detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/versionback",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "vibe-debt",
+  "desc": "AI code-debt scorer CLI — measures maintainability risk of AI-generated code across 12+ dimensions. Dogfood your own repo.",
+  "topics": [
+   "ai-code",
+   "ai-generated-code",
+   "cli",
+   "cli-tool",
+   "code-quality",
+   "code-smells",
+   "complexity",
+   "developer-tools",
+   "llm",
+   "maintainability",
+   "metrics",
+   "refactoring",
+   "software-quality",
+   "static-analysis",
+   "tech-debt",
+   "technical-debt",
+   "typescript"
+  ],
+  "stars": 0,
+  "lang": "TypeScript",
+  "url": "https://github.com/xuange-hu/vibe-debt",
+  "updated": "2026-10-24"
+ },
+ {
+  "name": "vibe-receipt",
+  "desc": "A receipt for what your AI coding agent actually did — local-first, zero-dependency evidence checker for Claude Code and Codex sessions.",
+  "topics": [
+   "ai-agent",
+   "audit",
+   "claude-code",
+   "cli",
+   "codex",
+   "local-first",
+   "provenance",
+   "receipt",
+   "verification",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/vibe-receipt",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "wasmseal",
+  "desc": "WebAssembly capability seal: import/export surface and privilege audit — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/wasmseal",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "winproof",
+  "desc": "Windows evidence-integrity toolkit — 18 rules, 90 assertions, cryptographic proof of system state. For DFIR & audits.",
+  "topics": [
+   "audit",
+   "autostart",
+   "blue-team",
+   "browser-hijack",
+   "dfir",
+   "digital-evidence",
+   "evidence-collection",
+   "forensics",
+   "host-audit",
+   "incident-response",
+   "integrity",
+   "powershell",
+   "read-only",
+   "registry",
+   "security",
+   "threat-hunting",
+   "windows",
+   "windows-forensics",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "PowerShell",
+  "url": "https://github.com/xuange-hu/winproof",
+  "updated": "2026-12-24"
+ },
+ {
+  "name": "workflowlint",
+  "desc": "Audit GitHub Actions workflows for the twelve mistakes that leak secrets — pull_request_target checkouts, script injection via event payloads, mutable refs next to OIDC, write-all tokens. SARIF, line numbers, 36 tests.",
+  "topics": [
+   "ci",
+   "devsecops",
+   "github-actions",
+   "python",
+   "sarif",
+   "security",
+   "static-analysis",
+   "supply-chain"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/workflowlint",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "wormsign",
+  "desc": "agent-config worm signature detector — zero-dep, evidence-first, text/json.",
+  "topics": [
+   "cli",
+   "evidence-first",
+   "python",
+   "security",
+   "signing",
+   "static-analysis",
+   "zero-dependency"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/wormsign",
+  "updated": "2026-12-23"
+ },
+ {
+  "name": "xuange-hu",
+  "desc": "CS student @ WUST — vehicle security CTF tooling and zero-dependency AI-agent/supply-chain security scanners",
+  "topics": [
+   "automotive-security",
+   "ctf",
+   "github-profile",
+   "open-source",
+   "security-tools"
+  ],
+  "stars": 0,
+  "lang": "",
+  "url": "https://github.com/xuange-hu/xuange-hu",
+  "updated": "2026-12-23"
+ }
+]

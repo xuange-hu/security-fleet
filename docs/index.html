@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>xuange-hu · security fleet</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--fg:#e6edf3;--mut:#8b949e;--acc:#58a6ff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg)}
+header{padding:32px 20px 16px;max-width:1100px;margin:0 auto}
+h1{margin:0 0 6px;font-size:26px}
+.sub{color:var(--mut);margin:0 0 16px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+input#q{flex:1;min-width:220px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font-size:15px}
+button.tab{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);cursor:pointer}
+button.tab.on{border-color:var(--acc);color:var(--acc)}
+main{max-width:1100px;margin:0 auto;padding:0 20px 48px}
+.count{color:var(--mut);font-size:13px;margin:6px 0 12px}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
+li{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--panel)}
+li a{color:var(--acc);text-decoration:none;font-weight:600;font-size:15px}
+li a:hover{text-decoration:underline}
+.desc{color:var(--mut);font-size:13px;margin:6px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 7px}
+.star{margin-left:6px;color:#e3b341;font-size:12px}
+footer{color:var(--mut);text-align:center;padding:24px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>security fleet · 140 tools</h1>
+  <p class="sub">零依赖 · 确定性 · 证据式安全审计器 · <a href="https://github.com/xuange-hu/security-fleet" style="color:var(--acc)">source</a> · <a href="data.json" style="color:var(--acc)">data.json</a></p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="搜索名称 / 描述 / topic，例如 mcp、tls、docker、sbom…" autocomplete="off">
+    <button class="tab on" data-sort="name">按名称</button>
+    <button class="tab" data-sort="stars">按 star</button>
+    <button class="tab" data-sort="updated">按更新</button>
+  </div>
+</header>
+<main>
+  <div class="count" id="count"></div>
+  <ul id="list"></ul>
+  <p class="sub" id="empty" style="display:none">没有匹配的工具。</p>
+</main>
+<footer>Generated from GitHub metadata · <a href="https://github.com/xuange-hu" style="color:var(--acc)">xuange-hu</a></footer>
+<script>
+let DATA=[],sortKey='name';
+const el=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+  const q=el('q').value.trim().toLowerCase();
+  let list=DATA.filter(x=>!q||(x.name+' '+x.desc+' '+(x.topics||[]).join(' ')).toLowerCase().includes(q));
+  list.sort((a,b)=> sortKey==='name'?a.name.localeCompare(b.name): sortKey==='stars'? (b.stars-a.stars)||a.name.localeCompare(b.name) : (b.updated||'').localeCompare(a.updated||''));
+  el('count').textContent='显示 '+list.length+' / '+DATA.length+' 个工具';
+  el('empty').style.display=list.length?'none':'block';
+  el('list').innerHTML=list.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.stars?`<span class="star">★ ${x.stars}</span>`:''}<div class="desc">${esc(x.desc||'')}</div><div class="tags">${(x.topics||[]).slice(0,6).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></li>`).join('');
+}
+el('q').addEventListener('input',render);
+document.querySelectorAll('button.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('button.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');sortKey=b.dataset.sort;render();}));
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>{el('count').textContent='加载 data.json 失败';});
+</script>
+</body>
+</html>
