@@ -4,6 +4,8 @@ Index of **xuange-hu**'s security tool fleet — 140 public repositories, zero-d
 
 - Live, searchable page: https://xuange-hu.github.io/security-fleet/
 - Machine-readable data: [`data.json`](data.json)
+> 真实样本验证记录（pinsentry / spfchain / templatetrap / depconfuse / algoswap 在真实开源产物上的命中与误报修复）：[`REAL-WORLD.md`](REAL-WORLD.md)
+
 - Main profile: https://github.com/xuange-hu
 
 > Every entry is generated from GitHub metadata (description / topics / stars). Search and filter in the web page.
