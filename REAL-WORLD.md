@@ -14,7 +14,34 @@ Purpose: find false positives / false negatives before asking anyone else to run
 | **templatetrap** | `Qwen/Qwen2.5-7B-Instruct` → `tokenizer_config.json` `chat_template` (2,507 B, 54 lines) | **Before fix:** 9 × TT003 `high` "tool-call smuggling" on the official template. **After fix:** 0 findings — TT003 now requires a tool-call token **and** an executable payload (`exec(`/`cmd`/`shell=`/`bash`/`curl`/`eval(`…) on the same line; added regression tests | ✅ Fixed in `templatetrap` |
 | **algoswap** | `jpadilla/pyjwt` → `jwt/algorithms.py` (1,126 lines) | 49 findings (mostly AS001 "algorithm literal in business logic") | ⚠️ Expected-by-design for a crypto library's algorithm registry; rule needs library-context handling (known limitation, not fixed) |
 
+### Round 2 (same day): 7 more tools, 1 real false-negative bug fixed
+
+| Tool | Real artifact | Result | Verdict |
+|---|---|---|---|
+| **hookplane** | 5 real `.claude/settings.json` from public repos (redis/RedisInsight, dartsim/dart, tonkeeper/tonkeeper-web, JasonXuDeveloper/Nino, potatoqualitee/kbupdate) + 33cn/chain33 | **Bug found:** the scanner expected flat `event -> [{command}]`, but Claude Code's real schema nests `event -> [{matcher, hooks: [{type, command}]}]` → real hooks were counted as 1 entry with empty command (false negative). **After fix:** nested schema is walked recursively, 6 real hook commands scanned. **False positives found & fixed:** HP002 fired on `"C:\Program Files\Git\bin\bash.exe"` (an interpreter path is not an outside write); HP003 fired on script name `guard-secrets.mjs` (filename containing "secret" is not a secret read). 5 real configs now 0 findings; fixture still 4 findings; 6 tests pass. | ✅ Fixed on `hookplane` (v1 moved) |
+| **envlint** | `tiangolo/full-stack-fastapi-template` → `.env` | 4 findings: ENV001 on literal `SECRET_KEY`, `FIRST_SUPERUSER_PASSWORD`, `POSTGRES_PASSWORD`; ENV007 on password embedded in `DATABASE_URL` | ✅ True positives (dev template still ships literal secrets) |
+| **dockerlint (docklint)** | same repo → `backend/Dockerfile` (1,771 B, 2 stages) | 1 high DRL003: final stage (`FROM python:3.14`) never declares `USER` → runs as root | ✅ True positive (verified: no `USER` line in file) |
+| **composelint** | `docker/awesome-compose` flask `compose.yaml`; fastapi template `compose.yml` + `compose.override.yml` | flask: 4 findings (1 warning + 3 note); fastapi compose.yml: 17 findings incl. CMP002 error "docker.sock mounted" at line 7 and CMP008 `adminer`/`backend:latest` unpinned; override: 27 findings incl. CMP010 "postgres published on all interfaces 5432:5432" | ✅ True positives (line numbers verified against file) |
+| **workflowlint** | `tiangolo/fastapi` → `.github/workflows/test.yml` (13,836 B) | 26 × WF007 note (mutable action refs, with line + job name) | ✅ True positives (all refs are version tags) |
+| **logxray** | LogHub `Apache/Apache_2k.log` (1,999 lines) | 0 exposures | ✅ True negative within declared scope (no `@`, no 11-digit runs, no "token" in file) |
+| **jwt-forensics** | jwt.io HS256 sample token | 1 high JW002: HS256 symmetric algorithm → check for RS256→HS256 key confusion | ✅ Expected by design |
+
+
 ## Reproduce
+
+```bash
+# hookplane on a real settings file with nested hooks
+python -m hookplane --settings .claude/settings.json --fail-on none
+
+# envlint / docklint / composelint / workflowlint / logxray
+python -m envlint scan .env --fail-on none
+python -m docklint scan backend/
+python -m composelint scan compose.yml
+python -m workflowlint scan .github/workflows/test.yml --fail-on none
+python -m logxray --log Apache_2k.log --fail-on none
+```
+
+Older commands:
 
 ```bash
 # pinsentry on a real workflow
