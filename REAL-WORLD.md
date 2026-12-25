@@ -118,3 +118,13 @@ A scripted audit invoked every Python CLI with a missing or unreadable input and
 - Suite check: all 129 Python test suites run locally; the only 2 failures were missing optional deps (PySide6 / python-can+ecdsa) that CI installs. All 74 fixed CLI repos' new tests pass.
 
 **Lesson:** a security gate that returns 0 when its input cannot be read is worse than a crashing gate — fail closed, exit non-zero, and test the error path.
+
+
+## Round 8 — second pass on legacy CLIs + README test-count truth
+Expanding the missing-input audit to the older, non-template repos found 9 more gate/CLI bugs, all fixed with regression tests and `v1` tags advanced:
+
+- **Tracebacks on missing input (3):** `constant-time-audit` opened a nonexistent path unguarded; `pcaplens search` bypassed the `PcapError` guard used by `summary`/`flows`/`dns`; `gitscrub history --log` opened with no `OSError` handler. Each now prints one `...: error: ...` line to stderr and exits `2`.
+- **Silent clean pass on missing input (3):** `redoslint scan` walked an empty list and printed "no findings"; `sbomkit sbom` lacked the existence check its `scan` sibling already had; `canary-config-diff` crashed on the first missing config instead of a controlled error. All now exit `2` with a message.
+- **Wrong exit code / partial failure (2):** `tfguard` missing path exited `1` (same as findings) — now `2`; `secgraph merge` returned `0` with an empty graph when **every** SARIF input was unreadable — now prints each error and exits `2` (partial merges remain allowed and surface `errors` in every renderer).
+- **`vehsec`** let `FileNotFoundError` escape from Click commands (`dbc info --file`, `v2x`, etc.); the entrypoint now catches `OSError`/`ValueError`, prints `Error: ...`, exits `2`. Test added with a missing DBC file.
+- **README truth audit:** a script compared every Python repo's `tests-N` badge against `pytest --collect-only`. Fixed stale test counts in 27 README files across 17 repos (including `tfguard` 288→273, `vehsec` 331→291, `sbomkit` 344→345, `secgraph` 23→24, `pcaplens` 79→80, `sudolint` 132→134, plus body counts in `civet`/`cronlint`/`headervet`/`hookvet`/`iamlint`/`mcplock`/`specvet`/`tlslint`/`unitlint` and the Chinese READMEs). `firmprint` 325 = 219 passed + 106 fixture-dependent skips; `tlslint` 260 default / 297 with `--runslow`.
