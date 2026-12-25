@@ -85,3 +85,15 @@ python -m spfchain --zone google.com.zone --fail-on none
 ## Follow-ups
 - algoswap: add a library/registry context heuristic (class-level dict of algorithm names) to cut AS001 noise.
 - Add 5 more real-world runs (logxray on a real log, hookplane on a real Claude Code settings.json, depconfuse on a real lockfile, …).
+
+
+## Round 5 — CI dogfooding catches a real baseline bug
+**Trigger:** after pinning all 174 workflows to commit SHAs, composelint's `fleet` job (installing `seclint@v1`) failed on its own committed `.seclint-baseline.json`:
+
+```
+ValueError: baseline format is 1, this seclint expects 2; regenerate it with --write-baseline
+```
+
+**Fix:** `seclint/src/seclint/baseline.py` now migrates v1 baselines in place (keeps the stored fingerprint and computes the v2 fingerprint from rule/uri/message with time normalisation) instead of raising; unknown future formats still raise. Regression tests: `test_old_baseline_format_is_migrated_not_fatal` and `test_future_baseline_format_is_rejected` (58 tests OK). composelint / sshdguard / envlint baselines regenerated to format 2 and CI is green.
+
+**Lesson:** versioned file formats in a CI gate are an API — old baselines must stay readable.
