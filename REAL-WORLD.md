@@ -41,6 +41,19 @@ Purpose: find false positives / false negatives before asking anyone else to run
 Round 3 brings the real-world validated tool count to **18**.
 
 
+### Round 4: flagship `seclint` on a real full-stack repo + OS/network auditors
+
+| Tool | Real artifact | Result | Verdict |
+|---|---|---|---|
+| **seclint** | `tiangolo/full-stack-fastapi-template` (3.9 MB checkout; 34 files scanned) | Ran clean (exit 0, `--fail-on none`): **200 findings — 12 error, 36 warning, 152 note; 40 corroborated**. Errors are real: `.env` literal `SECRET_KEY`/passwords + DSN password (ENV001/ENV007); `backend/Dockerfile` runtime stage never sets USER (LYR103 + DRL003, two engines independently corroborate); `compose.yml:7` docker.sock mounted (CMP002 + DRC004); `Dockerfile.playwright:8` pipe-to-shell (LYR301 + DRL008). Warnings: mutable action refs in `id-token: write` jobs (WF006, 14×), missing `no-new-privileges` (CMP007), unpinned `adminer`/`backend:latest` (CMP008). Notes: 56 generic-password-assignment in e2e test fixtures (`randomsuperlongpassword123`). | ✅ No crash, no obvious false positive in error/warning set |
+| **sshdguard** | OpenSSH upstream default `sshd_config` (3,390 B) | 2 findings: medium SHD070 no AllowUsers/AllowGroups; note SHD074 posture not pinned (no explicit auth-method keyword) | ✅ True positives |
+| **sudolint** | `sudo-project/sudo` `examples/sudoers.in` (4,211 B) | 36 findings (16 critical, 13 high, 5 medium, 2 low); e.g. line 68 `root ALL=(ALL:ALL) ALL` → SUD003/SUD020, line 72 `FULLTIMERS ... NOPASSWD: ALL` → SUD002/SUD003, line 132 later `ALL CDROM` overrides earlier → SUD040. Verified no commented-out lines were flagged | ✅ True positives |
+| **nginxvet** | nginx upstream default `conf/nginx.conf` (2,630 B) | 6 findings: 4 medium missing security headers/HTTPS redirect on port-80 server, medium NGV307 `include mime.types` not present next to the scanned file, low NGV119 `listen` without `reuseport` | ✅ Expected (the include target genuinely is not in the scan dir) |
+| **redoslint** | `django/django` `django/core/validators.py` (25,550 B, many `re.compile` patterns) | 0 findings | ✅ Plausible true negative: Django's validators use bounded quantifiers; no obvious nested-quantifier pattern |
+
+Round 4 brings the real-world validated tool count to **23**.
+
+
 ## Reproduce
 
 ```bash
