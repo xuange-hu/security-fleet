@@ -57,7 +57,10 @@ function render(){
   el('empty').style.display=list.length?'none':'block';
   el('list').innerHTML=list.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.stars?`<span class="star">★ ${x.stars}</span>`:''}<div class="desc">${esc(x.desc||'')}</div><div class="tags">${(x.topics||[]).slice(0,6).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></li>`).join('');
 }
-el('q').addEventListener('input',render);
+// Deep link: ?q=seclint (used as each tool repo's Homepage URL)
+const initialQ=new URLSearchParams(location.search).get('q');
+if(initialQ){el('q').value=initialQ;}
+el('q').addEventListener('input',()=>{const u=new URL(location.href);const v=el('q').value.trim();if(v)u.searchParams.set('q',v);else u.searchParams.delete('q');history.replaceState(null,'',u);render();});
 document.querySelectorAll('button.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('button.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');sortKey=b.dataset.sort;render();}));
 fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;render();}).catch(()=>{el('count').textContent='加载 data.json 失败';});
 </script>
