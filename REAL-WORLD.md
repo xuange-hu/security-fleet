@@ -107,3 +107,14 @@ Adding the 2026-12-25 repos (`data-clinic`, `repro-pocket`, `prompt-audit`) to t
 - **prompt-audit rule noise:** PA001 did not accept its own recommended `<user_input>...</user_input>` delimiter, and PA005 flagged standalone system prompts with no user input. Both fixed; 14 → 21 tests.
 - **repro-pocket `--version` reported 0.1.0 while package.json said 0.1.1** (hard-coded constant). Now reads package.json; redaction also keeps `$&`/`$1` in captured values literal. 7 → 9 tests.
 - `data-clinic` passed its audit (7 tests); CI badges, pinned actions, v1 tags + Releases, homepage and topics added to all three repos.
+
+
+## Round 7 — fleet-wide fail-open CLI audit (87 repos fixed)
+A scripted audit invoked every Python CLI with a missing or unreadable input and checked the exit code. Result: the shared template had a fail-open bug.
+
+- **74 template CLIs returned exit 0 on I/O or parse errors.** They ended with `return 0 if passes(report, args.fail_on) else 1`, ignoring `report.errors`; a typo in a CI path produced a clean "0 findings" run. All 74 now return `2` when `report.errors` is non-empty; README contracts updated; one regression test added per repo (`test_missing_input_exits_two`); 74/74 verified locally and `v1` tags advanced.
+- **6 `os.walk` scanners silently accepted a nonexistent path** (`pqscope`, `rustfence`, `mnemovet`, `bpfwarden`, `flagward`, `taintpath`). Each now records `errors` ("path does not exist"), supports a single file path, exits `2`, and has a regression test.
+- **7 legacy CLIs dumped a Python traceback on missing/malformed input** (`jwt-forensics`, `prompt-inject-lint`, `sbom-poison-diff`, `attest-chain`, `blast-radius`, `policy-ce-engine`, `entropy-lens`). Each now prints one concise `error:` line to stderr and exits `2`; regression tests added.
+- Suite check: all 129 Python test suites run locally; the only 2 failures were missing optional deps (PySide6 / python-can+ecdsa) that CI installs. All 74 fixed CLI repos' new tests pass.
+
+**Lesson:** a security gate that returns 0 when its input cannot be read is worse than a crashing gate — fail closed, exit non-zero, and test the error path.
