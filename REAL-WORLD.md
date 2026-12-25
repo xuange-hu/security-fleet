@@ -97,3 +97,13 @@ ValueError: baseline format is 1, this seclint expects 2; regenerate it with --w
 **Fix:** `seclint/src/seclint/baseline.py` now migrates v1 baselines in place (keeps the stored fingerprint and computes the v2 fingerprint from rule/uri/message with time normalisation) instead of raising; unknown future formats still raise. Regression tests: `test_old_baseline_format_is_migrated_not_fatal` and `test_future_baseline_format_is_rejected` (58 tests OK). composelint / sshdguard / envlint baselines regenerated to format 2 and CI is green.
 
 **Lesson:** versioned file formats in a CI gate are an API — old baselines must stay readable.
+
+
+## Round 6 — auditing the three newest fleet repos
+Adding the 2026-12-25 repos (`data-clinic`, `repro-pocket`, `prompt-audit`) to the fleet exposed four real defects, all fixed with regression tests:
+
+- **prompt-audit PA002 echoed the secret it found.** Scanning a template printed up to 40 chars of the matched key into stdout/CI logs. Messages now redact the value; test asserts the secret appears nowhere in stdout/stderr.
+- **prompt-audit `scan <dir>` crashed** with `Is a directory` even though the README promised directory support. `scan_paths` now recursively expands `.yaml/.yml/.json/.md/.txt` in sorted order.
+- **prompt-audit rule noise:** PA001 did not accept its own recommended `<user_input>...</user_input>` delimiter, and PA005 flagged standalone system prompts with no user input. Both fixed; 14 → 21 tests.
+- **repro-pocket `--version` reported 0.1.0 while package.json said 0.1.1** (hard-coded constant). Now reads package.json; redaction also keeps `$&`/`$1` in captured values literal. 7 → 9 tests.
+- `data-clinic` passed its audit (7 tests); CI badges, pinned actions, v1 tags + Releases, homepage and topics added to all three repos.
