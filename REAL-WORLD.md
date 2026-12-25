@@ -27,6 +27,20 @@ Purpose: find false positives / false negatives before asking anyone else to run
 | **jwt-forensics** | jwt.io HS256 sample token | 1 high JW002: HS256 symmetric algorithm → check for RS256→HS256 key confusion | ✅ Expected by design |
 
 
+### Round 3: AI-agent scanners on `anthropics/skills` + real k8s / OpenAPI / Terraform
+
+| Tool | Real artifact | Result | Verdict |
+|---|---|---|---|
+| **skillvet** | `anthropics/skills` (169 files, incl. 20 official `SKILL.md`) | **Before:** 593 findings, risk 100/100 CRITICAL. **After rule tuning:** 119 findings. SKV002 461→86 (bare URL is not egress), SKV009 29→2, SKV001 23→0 (file-based secrets only), SKV003 26→9 (must have read verb; `Sam@example.com` no longer matches `SAM`), SKV012 8→0 (`eval (` prose ≠ `eval()`), SKV013 43→19 (must be access, not markdown link / `#!`). Tests 139 pass. Residual: 2 critical SKV009 are literal "do not tell the user" phrases in official guidance prose; 86 SKV002 are documented `curl` examples. | ✅ Fixed on `skillvet` (v1 moved) |
+| **agent-scan** | same repo (99 scanned files) | **Before:** 7 findings, risk 92. **After:** 3 findings, risk 62. Fixed AS-S005 flagging constant `http://localhost:5173` as "destination derived from external input" (3×) and AS-S003 flagging `os.environ.get("HTTPS_PROXY")` near `urllib.request` (proxy config, not a secret). New tests cover both, plus `API_KEY` and `169.254.169.254` still flagged. 74 tests pass. Residual: 2 × AS-S001 `subprocess.Popen(..., shell=True)` in dev helper scripts; 1 × AS-S010 `rm -rf dist bundle.html` in build script. | ✅ Fixed on `agent-scan` |
+| **kubeguard** | `kubernetes/examples/web/guestbook/all-in-one/guestbook-all-in-one.yaml` (3,471 B, 3 workloads) | HIGH KG006/KG007 per container (no `allowPrivilegeEscalation:false`, no `runAsNonRoot`); MEDIUM KG040 no NetworkPolicy selects the workload; KG021 automount token | ✅ True positives |
+| **specvet** | `swagger-api/swagger-petstore` `openapi.yaml` (23 KB, 19 operations) | 155 findings (12 critical, 19 high, 80 medium, 44 low), auth coverage 47.4%; e.g. SPV002/SPV004 on `/store/order/{orderId}` GET/DELETE without security | ✅ Expected: petstore is deliberately an insecure demo API |
+| **tfguard** | `hashicorp/terraform-provider-aws` `infrastructure/repository/main.tf` (backend only) + `.ci/opa-policies/.../acmpca_deletion_time/pass/main.tf` (1 resource) | backend-only file → "no findings, 0 resources" (no invented resources); ACMPCA test file → 1 medium TFG060 "state has no remote backend" | ✅ Parser behaved correctly on both |
+| **prompt-inject-lint** | `anthropics/skills` (220 files) | 2 medium PIL004, both the same literal "do not tell the user" prose lines in `build-eval.md:227` and `managed-agents-multiagent.md:359`; 0 in 218 other files | ⚠️ High precision; same benign-phrase limitation as SKV009 |
+
+Round 3 brings the real-world validated tool count to **18**.
+
+
 ## Reproduce
 
 ```bash
