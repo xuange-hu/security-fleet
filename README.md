@@ -6,7 +6,7 @@ Index of **xuange-hu**'s security tool fleet — 143 public repositories, zero-d
 - Machine-readable data: [`data.json`](data.json)
 - CLI contract (2026-12-26): **96 Python CLIs fail closed with exit 2 on missing/unreadable input** (74 template CLIs + 6 path scanners + 7 legacy CLIs in Round 7, + 9 legacy CLIs in Round 8)
 - Curated awesome list: **[awesome-zero-dep-security](https://github.com/xuange-hu/awesome-zero-dep-security)**
-- Fleet hygiene (2026-12-26): **151 public repos · 185 workflows · 0 unpinned action refs · 100% description/topics · 150/151 LICENSE (profile repo excluded) · v1 release on 105 repos**
+- Fleet hygiene (2026-12-26): **151 repos (145 public + 6 private) · 185 workflows · 0 unpinned action refs · 100% description/topics · 150/151 LICENSE (profile repo excluded) · 142 repos with releases (105 on v1)**
 > 真实样本验证记录（pinsentry / spfchain / templatetrap / depconfuse / algoswap 在真实开源产物上的命中与误报修复）：[`REAL-WORLD.md`](REAL-WORLD.md)
 
 - Main profile: https://github.com/xuange-hu
