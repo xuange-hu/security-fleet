@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Validate index data and README sync
+        run: |
+          python - <<'PY'
+          import json, pathlib
+
+          data = json.loads(pathlib.Path("data.json").read_text(encoding="utf-8"))
+          docs = json.loads(pathlib.Path("docs/data.json").read_text(encoding="utf-8"))
+          repos = json.loads(pathlib.Path("docs/repos.json").read_text(encoding="utf-8"))
+          readme = pathlib.Path("README.md").read_text(encoding="utf-8")
+
+          assert isinstance(data, list) and data, "data.json must be a non-empty list"
+          names = [tool["name"] for tool in data]
+          assert len(names) == len(set(names)), "duplicate tool names in data.json"
+          assert [tool["name"] for tool in docs] == names, "docs/data.json is out of sync with data.json"
+          assert [repo["name"] for repo in repos["repos"]] == sorted(names), "docs/repos.json is out of sync"
+          missing = [name for name in names if f"[**{name}**]" not in readme]
+          assert not missing, f"README is missing tool links: {missing}"
+          assert f"## All tools ({len(data)})" in readme, "README heading count is stale"
+          print(f"ok: {len(data)} tools, README and docs in sync")
+          PY

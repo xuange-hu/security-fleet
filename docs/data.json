@@ -27,7 +27,7 @@
   "stars": 0,
   "lang": "JavaScript",
   "url": "https://github.com/xuange-hu/agent-scan",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "algoswap",
@@ -43,7 +43,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/algoswap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "approvalgap",
@@ -59,7 +59,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/approvalgap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "aspathlens",
@@ -75,7 +75,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/aspathlens",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "attest-chain",
@@ -93,7 +93,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/attest-chain",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "authchain",
@@ -112,7 +112,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/authchain",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "badgebond",
@@ -128,7 +128,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/badgebond",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "bilibili-video-crawler",
@@ -155,7 +155,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/bilibili-video-crawler",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "blast-radius",
@@ -171,7 +171,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/blast-radius",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "bpfwarden",
@@ -188,7 +188,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/bpfwarden",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "breakout",
@@ -204,7 +204,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/breakout",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "buildsecret",
@@ -220,7 +220,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/buildsecret",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "canary-config-diff",
@@ -237,7 +237,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/canary-config-diff",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "cbomdiff",
@@ -253,7 +253,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/cbomdiff",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "certclock",
@@ -271,7 +271,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/certclock",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "cfgseed",
@@ -289,7 +289,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/cfgseed",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "citeguard",
@@ -305,7 +305,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/citeguard",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "civet",
@@ -335,7 +335,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/civet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "composelint",
@@ -355,7 +355,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/composelint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "constant-time-audit",
@@ -371,7 +371,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/constant-time-audit",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "credplane",
@@ -388,7 +388,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/credplane",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "cronlint",
@@ -406,7 +406,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/cronlint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "cryptoinv",
@@ -423,7 +423,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/cryptoinv",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "ctwatch",
@@ -442,6 +442,21 @@
   "updated": "2026-12-23"
  },
  {
+  "name": "data-clinic",
+  "desc": "Offline JSONL quality checks for duplicates, split leakage, and nested email or credential patterns. Reports omit matched values.",
+  "topics": [
+   "ai",
+   "data-validation",
+   "dataset-quality",
+   "jsonl",
+   "privacy"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/data-clinic",
+  "updated": "2026-12-25"
+ },
+ {
   "name": "dataleakscan",
   "desc": "training-data PII and secret residue scanner — zero-dep, evidence-first, text/json.",
   "topics": [
@@ -456,7 +471,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/dataleakscan",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "dataproof",
@@ -472,7 +487,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/dataproof",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "dbcshadow",
@@ -488,7 +503,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/dbcshadow",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "deferredhook",
@@ -504,7 +519,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/deferredhook",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "depconfuse",
@@ -520,7 +535,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/depconfuse",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "devdeck",
@@ -537,7 +552,7 @@
   "stars": 0,
   "lang": "TypeScript",
   "url": "https://github.com/xuange-hu/devdeck",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "docklint",
@@ -555,7 +570,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/docklint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "domainbind",
@@ -572,7 +587,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/domainbind",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "drillproof",
@@ -588,7 +603,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/drillproof",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "eastwest",
@@ -604,7 +619,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/eastwest",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "egressledger",
@@ -620,7 +635,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/egressledger",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "entropy-lens",
@@ -636,7 +651,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/entropy-lens",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "envlint",
@@ -656,7 +671,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/envlint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "firelint",
@@ -686,7 +701,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/firelint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "firmprint",
@@ -716,7 +731,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/firmprint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "flagward",
@@ -732,7 +747,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/flagward",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "flakehunt",
@@ -748,7 +763,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/flakehunt",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "gatecheck",
@@ -764,7 +779,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/gatecheck",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "gitscrub",
@@ -780,7 +795,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/gitscrub",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "graphqlshield",
@@ -796,7 +811,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/graphqlshield",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "harvest",
@@ -812,7 +827,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/harvest",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "headervet",
@@ -858,7 +873,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/hookplane",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "hookvet",
@@ -904,7 +919,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/hybridkex",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "iamlint",
@@ -934,7 +949,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/iamlint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "instrinject",
@@ -950,7 +965,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/instrinject",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "isolationgap",
@@ -966,7 +981,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/isolationgap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "jwt-forensics",
@@ -982,7 +997,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/jwt-forensics",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "killmap",
@@ -999,7 +1014,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/killmap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "kitdrift",
@@ -1015,7 +1030,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/kitdrift",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "kubeguard",
@@ -1045,7 +1060,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/kubeguard",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "layerlint",
@@ -1063,7 +1078,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/layerlint",
-  "updated": "2026-12-16"
+  "updated": "2026-12-24"
  },
  {
   "name": "lockdrift",
@@ -1080,7 +1095,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/lockdrift",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "logxray",
@@ -1096,7 +1111,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/logxray",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "manifestvet",
@@ -1172,7 +1187,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/metabreach",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "minutesla",
@@ -1188,7 +1203,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/minutesla",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "mnemovet",
@@ -1204,7 +1219,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/mnemovet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "modelvet",
@@ -1220,7 +1235,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/modelvet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "NexusAgent",
@@ -1246,7 +1261,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/NexusAgent",
-  "updated": "2026-10-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "NexusBot",
@@ -1296,7 +1311,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/nginxvet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "obsgap",
@@ -1312,7 +1327,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/obsgap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "orphankey",
@@ -1328,7 +1343,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/orphankey",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "otp2clip",
@@ -1346,7 +1361,7 @@
   "stars": 0,
   "lang": "JavaScript",
   "url": "https://github.com/xuange-hu/otp2clip",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "pathproof",
@@ -1362,7 +1377,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/pathproof",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "pcaplens",
@@ -1392,7 +1407,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/pcaplens",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "permratchet",
@@ -1408,7 +1423,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/permratchet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "pickword-ime",
@@ -1438,7 +1453,7 @@
   "stars": 0,
   "lang": "Java",
   "url": "https://github.com/xuange-hu/pickword-ime",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "pinsentry",
@@ -1454,7 +1469,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/pinsentry",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "pivotpath",
@@ -1471,7 +1486,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/pivotpath",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "policy-ce-engine",
@@ -1487,7 +1502,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/policy-ce-engine",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "pqscope",
@@ -1506,6 +1521,24 @@
   "updated": "2026-12-23"
  },
  {
+  "name": "prompt-audit",
+  "desc": "Audit LLM system prompt templates for injection sinks, secret leakage and policy bypass (OWASP LLM01).",
+  "topics": [
+   "cli",
+   "llm-security",
+   "owasp",
+   "prompt-engineering",
+   "prompt-injection",
+   "python",
+   "security",
+   "static-analysis"
+  ],
+  "stars": 0,
+  "lang": "Python",
+  "url": "https://github.com/xuange-hu/prompt-audit",
+  "updated": "2026-12-25"
+ },
+ {
   "name": "prompt-inject-lint",
   "desc": "Deterministic static detector for prompt injection and instruction override patterns — zero-dep, evidence-first, text/json.",
   "topics": [
@@ -1520,7 +1553,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/prompt-inject-lint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "protoworm",
@@ -1536,7 +1569,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/protoworm",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "quotasift",
@@ -1552,16 +1585,25 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/quotasift",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "RAGShield",
   "desc": "RAG pipeline security linter: injection sinks, over-broad retrieval, PII exposure, missing filters and evals.",
-  "topics": [],
+  "topics": [
+   "ai-security",
+   "linter",
+   "llm-security",
+   "prompt-injection",
+   "python",
+   "rag",
+   "security",
+   "zero-dependency"
+  ],
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/RAGShield",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "rbacforge",
@@ -1593,7 +1635,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/recursecap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "redisvet",
@@ -1623,7 +1665,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/redisvet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "redline",
@@ -1639,7 +1681,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/redline",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "redoslint",
@@ -1672,6 +1714,20 @@
   "updated": "2026-12-24"
  },
  {
+  "name": "repro-pocket",
+  "desc": "Create local bug reproduction bundles as reviewable folders or ZIP archives. Redacts common secrets and never executes the recorded command.",
+  "topics": [
+   "bug-reporting",
+   "debugging",
+   "developer-tools",
+   "privacy"
+  ],
+  "stars": 0,
+  "lang": "JavaScript",
+  "url": "https://github.com/xuange-hu/repro-pocket",
+  "updated": "2026-12-25"
+ },
+ {
   "name": "reprogap",
   "desc": "reproducible build anti-pattern auditor — zero-dep, evidence-first, text/json.",
   "topics": [
@@ -1685,7 +1741,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/reprogap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "retentionmap",
@@ -1701,7 +1757,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/retentionmap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "riwanji",
@@ -1723,7 +1779,7 @@
   "stars": 0,
   "lang": "HTML",
   "url": "https://github.com/xuange-hu/riwanji",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "rolegap",
@@ -1740,7 +1796,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/rolegap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "rotary",
@@ -1756,7 +1812,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/rotary",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "rustfence",
@@ -1790,7 +1846,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sandboxdrift",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "sbom-poison-diff",
@@ -1807,7 +1863,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sbom-poison-diff",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "sbomkit",
@@ -1853,7 +1909,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/schemeshift",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "scopecreep",
@@ -1869,7 +1925,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/scopecreep",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "screen-translator",
@@ -1898,7 +1954,7 @@
   "stars": 1,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/screen-translator",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "secgraph",
@@ -1915,7 +1971,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/secgraph",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "name": "seclint",
@@ -1939,7 +1995,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/seclint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "secretsweep",
@@ -1957,7 +2013,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/secretsweep",
-  "updated": "2026-12-16"
+  "updated": "2026-12-24"
  },
  {
   "name": "seedkeytrace",
@@ -1973,7 +2029,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/seedkeytrace",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "sessionfix",
@@ -1989,7 +2045,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sessionfix",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "shadowapi",
@@ -2005,7 +2061,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/shadowapi",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "sigcover",
@@ -2022,7 +2078,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sigcover",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "skillvet",
@@ -2052,7 +2108,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/skillvet",
-  "updated": "2026-12-14"
+  "updated": "2026-12-25"
  },
  {
   "name": "specvet",
@@ -2082,7 +2138,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/specvet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "spfchain",
@@ -2100,7 +2156,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/spfchain",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "sshdguard",
@@ -2118,7 +2174,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sshdguard",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "sudolint",
@@ -2148,7 +2204,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sudolint",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "sysctlvet",
@@ -2178,7 +2234,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/sysctlvet",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "taintpath",
@@ -2211,7 +2267,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/templatetrap",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "tenantbind",
@@ -2227,7 +2283,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/tenantbind",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "testdrop",
@@ -2243,7 +2299,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/testdrop",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "tfguard",
@@ -2273,7 +2329,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/tfguard",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "timeline-forge",
@@ -2307,7 +2363,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/tlslint",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "tokenledger",
@@ -2323,7 +2379,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/tokenledger",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "tokenscope",
@@ -2339,7 +2395,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/tokenscope",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "topicblast",
@@ -2355,7 +2411,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/topicblast",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "trailseal",
@@ -2372,7 +2428,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/trailseal",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "ttlbreach",
@@ -2388,7 +2444,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/ttlbreach",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "ttllens",
@@ -2404,7 +2460,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/ttllens",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "typesmuggle",
@@ -2420,7 +2476,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/typesmuggle",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "udsoracle",
@@ -2437,7 +2493,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/udsoracle",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "unitlint",
@@ -2483,7 +2539,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/updateproof",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "upgradelens",
@@ -2499,7 +2555,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/upgradelens",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "vehsec",
@@ -2529,7 +2585,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/vehsec",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "versionback",
@@ -2545,7 +2601,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/versionback",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "vibe-debt",
@@ -2572,7 +2628,7 @@
   "stars": 0,
   "lang": "TypeScript",
   "url": "https://github.com/xuange-hu/vibe-debt",
-  "updated": "2026-10-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "vibe-receipt",
@@ -2592,7 +2648,7 @@
   "stars": 0,
   "lang": "JavaScript",
   "url": "https://github.com/xuange-hu/vibe-receipt",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "wasmseal",
@@ -2608,7 +2664,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/wasmseal",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "winproof",
@@ -2637,7 +2693,7 @@
   "stars": 0,
   "lang": "PowerShell",
   "url": "https://github.com/xuange-hu/winproof",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "name": "workflowlint",
@@ -2672,7 +2728,7 @@
   "stars": 0,
   "lang": "Python",
   "url": "https://github.com/xuange-hu/wormsign",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  },
  {
   "name": "xuange-hu",
@@ -2687,6 +2743,6 @@
   "stars": 0,
   "lang": "",
   "url": "https://github.com/xuange-hu/xuange-hu",
-  "updated": "2026-12-23"
+  "updated": "2026-12-25"
  }
 ]

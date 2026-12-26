@@ -1,6 +1,58 @@
 {
  "repos": [
   {
+   "name": "NexusAgent",
+   "description": "Lightweight agent framework: memory tools, pluggable LLM adapters, tool registry. Minimal dependencies, easy to extend.",
+   "topics": [
+    "agent-framework",
+    "agent-memory",
+    "ai-agent",
+    "cli",
+    "context-management",
+    "framework",
+    "lightweight",
+    "llm",
+    "llm-agents",
+    "local-first",
+    "mcp-client",
+    "memory",
+    "minimal-dependencies",
+    "plugin-architecture",
+    "python",
+    "tool-use"
+   ],
+   "language": "Python",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/NexusAgent"
+  },
+  {
+   "name": "NexusBot",
+   "description": "个人数字档案 · 单文件静态站：公开版 + AES-256-GCM 加密档案版，零外部请求，GitHub Pages 在线",
+   "topics": [
+    "aes-gcm",
+    "digital-archive",
+    "encrypted-archive",
+    "github-pages",
+    "personal-site",
+    "pwa",
+    "single-file",
+    "static-site",
+    "vanilla-javascript",
+    "web-crypto"
+   ],
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/NexusBot"
+  },
+  {
+   "name": "RAGShield",
+   "description": "RAG pipeline security linter: injection sinks, over-broad retrieval, PII exposure, missing filters and evals.",
+   "topics": [],
+   "language": "Python",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/RAGShield"
+  },
+  {
    "name": "agent-scan",
    "description": "Zero-dependency MCP/Agent security scanner — 30+ rules for prompt injection, tool abuse & secret leakage. Drop-in CI gate.",
    "topics": [
@@ -417,6 +469,20 @@
    "language": "Python",
    "stargazers_count": 0,
    "html_url": "https://github.com/xuange-hu/ctwatch"
+  },
+  {
+   "name": "data-clinic",
+   "description": "Offline JSONL quality checks for duplicates, split leakage, and nested email or credential patterns. Reports omit matched values.",
+   "topics": [
+    "ai",
+    "data-validation",
+    "dataset-quality",
+    "jsonl",
+    "privacy"
+   ],
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/data-clinic"
   },
   {
    "name": "dataleakscan",
@@ -1159,50 +1225,6 @@
    "html_url": "https://github.com/xuange-hu/modelvet"
   },
   {
-   "name": "NexusAgent",
-   "description": "Lightweight agent framework: memory tools, pluggable LLM adapters, tool registry. Minimal dependencies, easy to extend.",
-   "topics": [
-    "agent-framework",
-    "agent-memory",
-    "ai-agent",
-    "cli",
-    "context-management",
-    "framework",
-    "lightweight",
-    "llm",
-    "llm-agents",
-    "local-first",
-    "mcp-client",
-    "memory",
-    "minimal-dependencies",
-    "plugin-architecture",
-    "python",
-    "tool-use"
-   ],
-   "language": "Python",
-   "stargazers_count": 0,
-   "html_url": "https://github.com/xuange-hu/NexusAgent"
-  },
-  {
-   "name": "NexusBot",
-   "description": "个人数字档案 · 单文件静态站：公开版 + AES-256-GCM 加密档案版，零外部请求，GitHub Pages 在线",
-   "topics": [
-    "aes-gcm",
-    "digital-archive",
-    "encrypted-archive",
-    "github-pages",
-    "personal-site",
-    "pwa",
-    "single-file",
-    "static-site",
-    "vanilla-javascript",
-    "web-crypto"
-   ],
-   "language": "JavaScript",
-   "stargazers_count": 0,
-   "html_url": "https://github.com/xuange-hu/NexusBot"
-  },
-  {
    "name": "nginxvet",
    "description": "Zero-dependency evidence-first nginx security auditor - 37 rules, 3-pass, add_header inheritance trap",
    "topics": [
@@ -1428,6 +1450,23 @@
    "html_url": "https://github.com/xuange-hu/pqscope"
   },
   {
+   "name": "prompt-audit",
+   "description": "Audit LLM system prompt templates for injection sinks, secret leakage and policy bypass (OWASP LLM01).",
+   "topics": [
+    "cli",
+    "llm-security",
+    "owasp",
+    "prompt-engineering",
+    "prompt-injection",
+    "python",
+    "security",
+    "static-analysis"
+   ],
+   "language": "Python",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/prompt-audit"
+  },
+  {
    "name": "prompt-inject-lint",
    "description": "Deterministic static detector for prompt injection and instruction override patterns — zero-dep, evidence-first, text/json.",
    "topics": [
@@ -1472,14 +1511,6 @@
    "language": "Python",
    "stargazers_count": 0,
    "html_url": "https://github.com/xuange-hu/quotasift"
-  },
-  {
-   "name": "RAGShield",
-   "description": "RAG pipeline security linter: injection sinks, over-broad retrieval, PII exposure, missing filters and evals.",
-   "topics": [],
-   "language": "Python",
-   "stargazers_count": 0,
-   "html_url": "https://github.com/xuange-hu/RAGShield"
   },
   {
    "name": "rbacforge",
@@ -1583,6 +1614,19 @@
    "language": "Python",
    "stargazers_count": 0,
    "html_url": "https://github.com/xuange-hu/redoslint"
+  },
+  {
+   "name": "repro-pocket",
+   "description": "Create local bug reproduction bundles as reviewable folders or ZIP archives. Redacts common secrets and never executes the recorded command.",
+   "topics": [
+    "bug-reporting",
+    "debugging",
+    "developer-tools",
+    "privacy"
+   ],
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "html_url": "https://github.com/xuange-hu/repro-pocket"
   },
   {
    "name": "reprogap",
